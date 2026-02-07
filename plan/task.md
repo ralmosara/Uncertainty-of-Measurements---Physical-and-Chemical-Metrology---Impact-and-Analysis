@@ -1,0 +1,23 @@
+- [ ] **Phase 1: Environment & Backend Prep** <!-- id: 0 -->
+    - [ ] Install Python dependencies <!-- id: 1 -->
+    - [ ] Initialize Database <!-- id: 2 -->
+    - [ ] Launch Backend & Verify API/CORS <!-- id: 3 -->
+    - [ ] **[New]** Implement/Verify TUR Logic in Backend <!-- id: 4 -->
+- [x] **Phase 2: Frontend Scaffold** <!-- id: 5 -->
+    - [x] Initialize React App <!-- id: 6 -->
+    - [x] Install Dependencies <!-- id: 7 -->
+    - [x] Setup Routing and Layout <!-- id: 8 -->
+- [ ] **Phase 3: Core Features** <!-- id: 9 -->
+    - [/] **Uncertainty Calculator** <!-- id: 10 -->
+        - [x] Budget Table <!-- id: 11 -->
+        - [x] GUM Calculation Integration <!-- id: 12 -->
+    - [x] **Calibration & TUR** <!-- id: 13 -->
+        - [x] Create `TURCalculator` Component <!-- id: 14 -->
+        - [x] Compliance Checks (4:1 Rule) <!-- id: 15 -->
+    - [x] **Monte Carlo Simulation** <!-- id: 16 -->
+        - [x] Config Form & Histogram <!-- id: 17 -->
+- [ ] **Phase 4: Integration & Polish** <!-- id: 18 -->
+    - [x] Reports Generation <!-- id: 19 -->
+    - [x] Save/Load <!-- id: 20 -->
+- [ ] **Phase 5: Verification** <!-- id: 21 -->
+    - [x] End-to-End Test (GUM + TUR) <!-- id: 22 -->

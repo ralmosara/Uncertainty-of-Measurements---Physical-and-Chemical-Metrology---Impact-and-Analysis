@@ -1,0 +1,37 @@
+# Flask and extensions
+flask==3.0.0
+flask-restful==0.3.10
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.5
+flask-cors==4.0.0
+
+# Database (psycopg3 - better Windows support)
+psycopg[binary]>=3.1.18
+
+# Scientific computing
+numpy>=1.26.4
+scipy>=1.12.0
+pandas>=2.2.0
+
+# Visualization
+matplotlib>=3.8.2
+seaborn>=0.13.0
+
+# Report generation
+reportlab>=4.0.7
+openpyxl>=3.1.2
+
+# Background tasks (optional)
+celery>=5.3.4
+redis>=5.0.1
+
+# Server (Windows compatible)
+waitress>=2.1.2
+
+# Utilities
+python-dotenv==1.0.0
+marshmallow>=3.20.1
+
+# Testing
+pytest>=7.4.3
+pytest-flask>=1.3.0
